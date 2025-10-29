@@ -1,0 +1,2 @@
+timestamp,file_path,detection_type,details,quarantine_path
+2025-10-29T17:51:24.940257,./test_folder\eicar_test.txt,signature_match,8b3f191819931d1f2cef7289239b5f77c00b079847b9c2636e56854d1e5eff71,quarantine\20251029_175124_eicar_test.txt

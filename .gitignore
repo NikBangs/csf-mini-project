@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.env*/
+.build/
+.dist/
+.eggs/
+*.egg-info/
+.coverage*
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# VSCode
+.vscode/
+# Logs
+*.log
